@@ -25,7 +25,7 @@
     <td>
       <h3>Suna Design System</h3>
       <p><strong>Design and build consistent React interfaces.</strong> Suna brings React components, design tokens, themes, and icons into one system. The documentation includes an interactive component catalog, and the shared token source supports both application styles and Figma handoff.</p>
-      <p><a href="https://suna.huzstudio.com">Explore the docs ↗</a> · <a href="https://github.com/Huzstudio/suna">View source</a></p>
+      <p><a href="https://github.com/Huzstudio/suna">View source</a> · <a href="https://suna.huzstudio.com">suna.huzstudio.com ↗</a></p>
     </td>
   </tr>
   <tr>
@@ -35,7 +35,7 @@
     <td>
       <h3>Dine</h3>
       <p><strong>Manage restaurants and publish menus.</strong> Dine brings restaurant management, menu editing, publishing, and subscriptions together. The repository includes the Next.js web app and the .NET API.</p>
-      <p><a href="https://github.com/Huzstudio/dine">Explore Dine on GitHub ↗</a></p>
+      <p><a href="https://github.com/Huzstudio/dine">View source</a> · <a href="https://dine.huzstudio.com">dine.huzstudio.com ↗</a></p>
     </td>
   </tr>
   <tr>
@@ -55,7 +55,7 @@
     <td>
       <h3>NetMetric</h3>
       <p><strong>Instrument and monitor .NET applications.</strong> NetMetric offers independent packages for tagged metrics, system monitoring, and application instrumentation. Its integrations cover ASP.NET Core, databases, and messaging, with packages for exporting metrics and connecting to OpenTelemetry.</p>
-      <p><a href="https://www.nuget.org/packages/NetMetric/">Browse NuGet ↗</a> · <a href="https://github.com/Huzstudio/netmetric">View source</a></p>
+      <p><a href="https://www.nuget.org/packages/NetMetric/">Browse NuGet ↗</a> · <a href="https://github.com/Huzstudio/netmetric">View source</a> · <a href="https://netmetric.net">netmetric.net ↗</a></p>
     </td>
   </tr>
   <tr>
