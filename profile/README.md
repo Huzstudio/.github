@@ -58,6 +58,26 @@
       <p><a href="https://www.nuget.org/packages/NetMetric/">Browse NuGet ↗</a> · <a href="https://github.com/Huzstudio/netmetric">View source</a></p>
     </td>
   </tr>
+  <tr>
+    <td align="center" valign="middle" width="112">
+      <img src="./logos/velnorr.svg" width="80" height="80" alt="">
+    </td>
+    <td>
+      <h3>Velnorr</h3>
+      <p><strong>Control media and see system activity at a glance.</strong> Velnorr adds an animated status panel to macOS with media controls and feedback for volume, brightness, and battery events. It works on Macs with and without a notch.</p>
+      <p><a href="https://github.com/Huzstudio/velnorr">Explore Velnorr on GitHub ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle" width="112">
+      <img src="./logos/qevorn.svg" width="80" height="80" alt="">
+    </td>
+    <td>
+      <h3>Qevorn</h3>
+      <p><strong>Create and customize QR codes on your Mac.</strong> Qevorn is a native macOS app for generating, styling, validating, and exporting QR codes. It processes everything on-device and checks that your code can be read before you export it.</p>
+      <p><a href="https://github.com/Huzstudio/qevorn">Explore Qevorn on GitHub ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
